@@ -110,10 +110,10 @@ intermediate challenge problem.
 
 ### Stage 0: Fundamentals and Ethics (Meetings 1–2)
 
-| Meeting | What we learn | Two-week assignment (CyLab area) |
-| --- | --- | --- |
-| 1 | What cybersecurity and CTFs are; the code of ethics; Dosan's "first build strength" principle; computer and internet fundamentals (files, bits, bytes, IP addresses, and ports) | Create an account, join Classroom, and solve 5 General Skills problems |
-| 2 | Binary, hexadecimal, ASCII, and Base64; problem-solving habits (read carefully, search, and document solutions) | 10 cumulative General Skills problems and a first write-up |
+| Meeting | What we learn | Two-week assignment (CyLab area) | Write-up |
+| --- | --- | --- | --- |
+| 1 | What cybersecurity and CTFs are; the code of ethics; Dosan's "first build strength" principle; computer and internet fundamentals (files, bits, bytes, IP addresses, and ports) | Create an account, join Classroom, and solve 5 General Skills problems | [Session 1 — picoCTF 2021, 2026-11-15](../writeups/picoctf-2021-general-skills.md) |
+| 2 | Binary, hexadecimal, ASCII, and Base64; problem-solving habits (read carefully, search, and document solutions) | 10 cumulative General Skills problems and a first write-up | [Session 2 — picoCTF 2026, 2026-11-29](../writeups/picoctf-2026-general-skills.md) |
 
 ### Stage 1: Linux, Scripting, and the Hacker Mindset (Meetings 3–6)
 

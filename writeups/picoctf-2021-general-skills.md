@@ -6,6 +6,10 @@
 
 **Category:** General Skills
 
+**Session:** 0. Fundamentals and Ethics, session 1
+
+**Meeting:** 2026-11-15
+
 > Hosts, ports, and download URLs can vary by challenge instance, so `<host>`,
 > `<port>`, and `<file-url>` are placeholders. Replace any `academy{...}` flag
 > with the flag from your own instance.

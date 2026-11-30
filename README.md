@@ -20,4 +20,5 @@ Created by Yoo Jae-ha as a project at Art of Vector.
 
 ## Write-ups
 
-- [General Skills in CTFs — picoCTF 2021](writeups/picoctf-2021-general-skills.md)
+- [0. Fundamentals and Ethics, session 1 — picoCTF 2021 (2026-11-15)](writeups/picoctf-2021-general-skills.md)
+- [0. Fundamentals and Ethics, session 2 — picoCTF 2026 (2026-11-29)](writeups/picoctf-2026-general-skills.md)
